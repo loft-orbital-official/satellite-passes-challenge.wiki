@@ -29,4 +29,5 @@ Welcome to the home of Loft Orbital's official interview questions. The main que
 - Loft failed mission
 
 
-I am not affiliated with Loft Orbital.
+I am not 
+not affiliated with Loft Orbital.
