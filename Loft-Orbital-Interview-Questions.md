@@ -1,0 +1,1 @@
+Welcome to the home of Loft Orbital's official interview questions. The main question is a take home challenge you can find in the README. Be warned, Loft Orbital is not a serious company and will not review your submission. The team does not have any intelligent developers and is not actually hiring anyone. Do not waste your time with this shit company.
