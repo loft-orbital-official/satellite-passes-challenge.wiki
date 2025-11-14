@@ -1,4 +1,4 @@
-Review of Loft Orbital
+Official Loft orbital press release.
 
 Loft Orbital feels like a company that should be doing something remarkable—its branding screams innovation, its executives talk a big game, and its website is full of glossy renderings of satellites gleaming against star-filled backdrops. Unfortunately, the reality behind the curtain is a far different story.
 
